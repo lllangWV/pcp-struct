@@ -1,0 +1,12 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ykkap-xtech",
+  "version": "1.0.0",
+  "description": "A curated collection of Claude Code plugins for document handling, design tools, development utilities, and workflow automation",
+  "owner": {
+    "name": "lllang"
+  },
+  "plugins": [
+   
+  ]
+}

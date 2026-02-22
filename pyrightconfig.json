@@ -1,0 +1,32 @@
+{
+  "include": ["src/**/*.py", "tests/**/*.py"],
+  "ignore": [
+    "**/*.ipynb",
+    "**/docs_hooks.py",
+    "docs/",
+    "sphinx/",
+    "examples/",
+    ".github/",
+    "**/_version.py",
+    ".claude/",
+    ".pixi/"
+  ],
+  "pythonPlatform": "All",
+  "pythonVersion": "3.13",
+  "typeCheckingMode": "all",
+  "reportImplicitStringConcatenation": false,
+
+
+  
+  "reportAny": false,
+  "reportExplicitAny": false,
+  "reportUnnecessaryIsInstance": false,
+  "reportUnusedCallResult": false,
+  "reportMissingModuleSource": false,
+  "reportImportCycles": false,
+
+  "executionEnvironments": [
+    { "root": "docs", "reportMissingImports": false, "reportMissingModuleSource": false, "reportUnknownVariableType": false, "reportUnknownMemberType": false, "reportUnusedCallResult": false, "reportUnknownArgumentType": false },
+    { "root": "examples", "reportMissingImports": false, "reportMissingModuleSource": false, "reportCallIssue": false, "reportArgumentType": false, "reportAttributeAccessIssue": false, "reportUnknownMemberType": false, "reportUnknownVariableType": false, "reportUnknownParameterType": false, "reportUnknownArgumentType": false, "reportUnusedCallResult": false, "reportMissingParameterType": false, "reportUntypedFunctionDecorator": false },
+  ]
+}

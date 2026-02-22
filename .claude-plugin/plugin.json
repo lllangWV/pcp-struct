@@ -1,0 +1,11 @@
+{
+  "name": "template_project",
+  "version": "1.0.0",
+  "description": "PROJECT_DESCRIPTION",
+  "author": {
+    "name": "AUTHOR_NAME"
+  },
+  "repository": "https://github.com/GITHUB_OWNER/PROJECT_NAME",
+  "license": "LICENSE",
+  "skills": "./skills/"
+}
